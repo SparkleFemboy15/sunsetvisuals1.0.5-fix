@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "dev.sunsetmenu.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MinecraftClientMixin",
+    "ScreenMixin",
+    "InGameHudMixin",
+    "ChatScreenMixin",
+    "ClickableWidgetMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
